@@ -43,6 +43,7 @@ Use GitHub repositories to document everything. \o/
 - [Oleh Kuchuk](https://github.com/hzlmn/week-learning)
 - [Oliver Newth](https://garden.n3wth.com) [\(Source on GitHub\)](https://github.com/n3wth/n3wth/tree/main/apps/garden)
 - [Omar Bahareth](https://github.com/obahareth/knowledge)
+- [Perrin Yong](https://perrinyong.com/en/)
 - [Piotr Stojanow](https://github.com/psto/episteme)
 - [Prasanna Loganathar](https://github.com/prasannavl/knowledge)
 - [PuiMan Cheui](https://github.com/aleen42/PersonalWiki)
